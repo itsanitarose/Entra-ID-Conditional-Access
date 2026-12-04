@@ -91,5 +91,11 @@ Functional testing, device compliance validation, emergency access validation an
 
 <br>
 
+## Reflections
 
+Building the policy was the easy part. Most of my time went into understanding how each access decision affects the wider identity system.
+
+Every access rule introduces dependencies. Recognising those connections, anticipating failures and planning for recovery are just as important as designing the policy itself.
+
+My next area of exploration is Intune device enrolment and compliance, particularly how device compliance signals influence Conditional Access decisions.
 
