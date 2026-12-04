@@ -69,3 +69,27 @@ CA001 was configured in a Microsoft Entra ID lab tenant and retained in Report-o
 
 Functional testing, device compliance validation, emergency access validation and enforcement remain part of the proposed deployment plan.
 
+<br>
+
+## Proposed Testing and Deployment
+
+1. Validate policy scope and prerequisites.
+2. Establish emergency access accounts and confirm policy exclusions.
+3. Simulate access scenarios using the What If tool.
+4. Review Report-only sign-in results.
+5. Conduct a controlled pilot.
+6. Ensure equivalent tenant-wide protections are in place when transitioning from Security Defaults.
+7. Enforce the policy following successful validation.
+8. Roll back if unexpected business disruption occurs.
+
+<br>
+
+## Project Documentation
+
+- [Conditional Access Policy Design (PDF)](./Conditional-Access-Policy-Design.pdf)
+- [Entra ID Configuration Evidence](./screenshots/)
+
+<br>
+
+
+
