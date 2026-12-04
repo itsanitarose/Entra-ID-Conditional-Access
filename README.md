@@ -30,3 +30,20 @@ The policy design was guided by five questions:
 These questions informed the policy scope, grant requirements, session restrictions and deployment strategy.
 
 <br>
+
+## Policy Decisions
+
+| Decision | Reasoning |
+|---|---|
+| Finance-Readers | Limit the policy to the intended business group. |
+| All cloud apps | Maintain consistent access requirements across cloud resources. |
+| Require MFA | Reduce the risk associated with compromised credentials. |
+| Require a compliant device | Reduce exposure to insecure devices. |
+| AND logic | Require both security controls to be satisfied. |
+| Four-hour sign-in frequency | Balance session security with operational needs. |
+| Never persistent browser sessions | Reduce exposure from unattended browser sessions. |
+| Report-only mode | Assess policy impact before enforcement. |
+
+<br>
+
+![CA001 configured in Report-only mode](screenshots/07-CA001-Report-Only.png)
