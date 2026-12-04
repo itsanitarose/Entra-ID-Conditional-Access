@@ -101,9 +101,9 @@ The diagram illustrates the expected grant-control outcomes of CA001, assuming s
 
 ### Policy Configuration
 
-CA001 was configured in Microsoft Entra ID and retained in Report-only mode to avoid unintended access disruption.
+CA001 was configured in Microsoft Entra ID and retained in Report-only mode.
 
-![CA001 configured in Report-only mode](screenshots/07-CA001-Report-Only.png)
+[View configuration evidence (PDF)](./Entra-ID-Configuration-Evidence.pdf)
 
 <br>
 
