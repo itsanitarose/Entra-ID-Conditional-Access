@@ -47,3 +47,17 @@ These questions informed the policy scope, grant requirements, session restricti
 <br>
 
 ![CA001 configured in Report-only mode](screenshots/07-CA001-Report-Only.png)
+
+<br>
+
+## Risks and Dependencies
+
+Introducing these controls creates dependencies that must be addressed before enforcement:
+
+- Accurate security group membership.
+- Successful MFA registration.
+- Intune device enrolment and compliance.
+- Emergency administrative access.
+- Preservation of tenant-wide security protections.
+- Continuity of time-sensitive Finance operations.
+
