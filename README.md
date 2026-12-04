@@ -14,3 +14,19 @@ I designed and configured a Conditional Access policy in Microsoft Entra ID to p
 - Five test users across two security groups: `Finance-Readers`: 3 users `HR-Admins`: 2 users.
 - Security Defaults enabled as baseline protection.
 - Microsoft Entra ID P2 for Conditional Access configuration.
+
+<br>
+
+## The Thinking Behind the Design
+
+The policy design was guided by five questions:
+
+- What am I trying to protect?
+- Who needs access, and under what conditions?
+- Which controls address the identified risks?
+- What dependencies and unintended consequences could these controls introduce?
+- How would I restore access without weakening security?
+
+These questions informed the policy scope, grant requirements, session restrictions and deployment strategy.
+
+<br>
