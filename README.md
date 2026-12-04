@@ -46,9 +46,67 @@ These questions informed the policy scope, grant requirements, session restricti
 
 <br>
 
+### Conditional Access Decision Flow
+
+```mermaid
+flowchart TD
+    A["Access request to a cloud resource"] --> B{"Does CA001 apply?"}
+    B -->|No| C["Policy not applied"]
+    B -->|Yes| D{"Device compliant?"}
+    D -->|No| E["Requirements not met"]
+    D -->|Yes| F{"MFA satisfied?"}
+    F -->|No| G["User action required"]
+    F -->|Yes| H["Both grant requirements met"]
+
+    E --> I["Report-only: Failure"]
+    G --> J["Report-only: User action required"]
+    H --> K["Report-only: Success"]
+
+    subgraph R["Current configuration · Report-only"]
+        I
+        J
+        K
+    end
+
+    I -.-> L["Would block access"]
+    J -.-> M["Would require MFA"]
+    K -.-> N["Grant requirements satisfied"]
+
+    subgraph S["Expected behaviour if enforced"]
+        L
+        M
+        N
+    end
+
+    classDef neutral fill:#f8fafc,stroke:#64748b,color:#334155
+    classDef decision fill:#e2e8f0,stroke:#475569,color:#0f172a
+    classDef fail fill:#fef2f2,stroke:#b91c1c,color:#991b1b
+    classDef pending fill:#fffbeb,stroke:#b45309,color:#92400e
+    classDef success fill:#ecfdf5,stroke:#047857,color:#065f46
+
+    class A,C neutral
+    class B,D,F decision
+    class E,I,L fail
+    class G,J,M pending
+    class H,K,N success
+
+
+```
+
+<br>
+
+The diagram illustrates the expected grant-control outcomes of CA001, assuming session requirements are satisfied. Final access remains subject to other applicable policies and permissions.
+
+<br>
+
+### Policy Configuration
+
+CA001 was configured in Microsoft Entra ID and retained in Report-only mode to avoid unintended access disruption.
+
 ![CA001 configured in Report-only mode](screenshots/07-CA001-Report-Only.png)
 
 <br>
+
 
 ## Risks and Dependencies
 
