@@ -103,7 +103,7 @@ The diagram illustrates the expected grant-control outcomes of CA001, assuming s
 
 CA001 was configured in Microsoft Entra ID and retained in Report-only mode.
 
-[View configuration results](./Entra%20ID%20Configuration%20Results.md)
+[View configuration results](./Entra%20ID%20Configuration%20Results..md)
 
 <br>
 
@@ -145,7 +145,7 @@ Functional testing, device compliance validation, emergency access validation an
 ## Project Documentation
 
 - [Conditional Access Policy Design (PDF)](./Conditional-Access-Policy-Design.pdf)
-- [Entra ID Configuration Results](./Entra%20ID%20Configuration%20Results.md)
+- [Entra ID Configuration Results](./Entra%20ID%20Configuration%20Results..md)
   
 <br>
 
